@@ -1,13 +1,9 @@
 Apple Discussions
-Blogger
-Campsite
-Championat
-Codementor
+Creativepool
 DMOJ
-Daum
 GNOME VCS
-Instagram
 Linktree
+OurDJTalk
 Portfolium
 RocketTube
 YandexMusic
